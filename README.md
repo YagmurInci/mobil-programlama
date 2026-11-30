@@ -18,6 +18,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **[Hafta 6 Lab](./Hafta6Lab/)** | Çok Sayfalı Expo Router Uygulaması | Dosya tabanlı Stack navigasyon ile Arıza Takip, Ürün Kataloğu ve Ders Programı modülleri. | Expo Router, Stack, [id] Rotaları | ✅ Tamamlandı |
 | **[Hafta 7 Lab](./Hafta7Lab/)** | Tema Uyumlu Günlük Plan Ekranı | Açık/koyu temaya göre kendiliğinden değişen özel bileşenlerle hazırlanmış günlük plan ekranı. | useColorScheme, Themed Bileşenler, Özel Hook | ✅ Tamamlandı |
 | **[Hafta 7 (2) Lab](./Hafta7_2Lab/)** | Kampüs Market Uygulaması | Ürün listesi, arama, ürün detayı ve ortak sepetten oluşan çok ekranlı alışveriş uygulaması. | Expo Router, Context API, FlatList, SafeAreaView | ✅ Tamamlandı |
+| **[Hafta 10 Lab](./Hafta10Lab/)** | API Tabanlı E-Ticaret Uygulaması | DummyJSON API'den ürün listeleme ve arama, dinamik ürün detayı, indirimli fiyat ve Context ile ortak sepet. | fetch, async/await, useEffect, Expo Router, Context API | ✅ Tamamlandı |
 | **[my-app](./my-app/)** | Expo Router & TypeScript Şablonu | TypeScript destekli, çift sekmeli, açık/koyu tema uyumlu başlangıç şablonu. | TypeScript, Expo Tabs, Themes | ✅ Tamamlandı |
 
 ---
@@ -66,6 +67,11 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | :---: | :---: | :---: |
 | <img src="./Hafta7_2Lab/screenshots/kampus-market-urun-listesi.jpeg" width="240" alt="Kampüs Market Ürün Listesi" /><br><sub><b>Ürün Listesi & Arama Kutusu</b></sub> | <img src="./Hafta7_2Lab/screenshots/kampus-market-urun-detay.jpeg" width="240" alt="Kampüs Market Ürün Detayı" /><br><sub><b>Detay & Adet Seçimi</b></sub> | <img src="./Hafta7_2Lab/screenshots/kampus-market-sepet.jpeg" width="240" alt="Kampüs Market Sepet" /><br><sub><b>Sepet & Toplam 3.200 TL</b></sub> |
 
+### 📌 7. Hafta 10: API Tabanlı E-Ticaret Uygulaması
+| Ürün Listesi | Ürün Detayı | Sepet |
+| :---: | :---: | :---: |
+| <img src="./Hafta10Lab/screenshots/urun-listesi.jpeg" width="240" alt="Hafta 10 Ürün Listesi" /><br><sub><b>API'den Ürünler & Arama</b></sub> | <img src="./Hafta10Lab/screenshots/urun-detay.jpeg" width="240" alt="Hafta 10 Ürün Detayı" /><br><sub><b>Dinamik Detay & İndirimli Fiyat</b></sub> | <img src="./Hafta10Lab/screenshots/sepet.jpeg" width="240" alt="Hafta 10 Sepet" /><br><sub><b>Sepet & Toplam Tutar</b></sub> |
+
 ---
 
 ## 🔍 Projelerin Detaylı İncelemesi
@@ -107,6 +113,10 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 ### 🔹 [Hafta 7 (2) Lab: Kampüs Market Uygulaması](./Hafta7_2Lab/)
 - **Özet:** Boş (blank) Expo şablonundan başlanıp Expo Router elle kurularak hazırlanmış alışveriş uygulaması. Üç ekran: ada göre aramalı **Ürünler** (`/`), kimliğe göre **Ürün detayı** (`/urun/[id]`) ve **Sepetim** (`/sepet`).
 - **Teknik Detaylar:** `createContext` + `useSepet` hook'u ile bütün ekranların paylaştığı ortak sepet (`sepeteEkle`, `adetArtir`, `adetAzalt`, `urunKaldir`, `sepetiBosalt`), stok sınırı kontrolü, `reduce` ile toplam adet / tutar hesabı, `FlatList` + `TextInput` araması ve `SafeAreaView` ile güvenli alan.
+
+### 🔹 [Hafta 10 Lab: API Tabanlı E-Ticaret Uygulaması](./Hafta10Lab/)
+- **Özet:** Blank Expo şablonu + elle kurulan Expo Router ile hazırlanmış, ürünleri **DummyJSON** REST API'sinden çeken üç ekranlı uygulama: **Ürünler** (`/`), **Ürün detayı** (`/urun/[id]`) ve **Sepetim** (`/sepet`).
+- **Teknik Detaylar:** `fetch` + `async/await` + `try/catch/finally` ile yükleme / hata / veri durumları, `useEffect` ile veri çekme ve temizleme fonksiyonu, `useLocalSearchParams` ile dinamik ID, Fragment kullanımı, `useSepet` custom hook'u ile ortak sepet; öğrenci görevleri olarak kartta puan, `Sepetim (n)` sayacı, indirimli fiyat hesabı ve API üzerinden ürün arama.
 
 ### 🔹 [my-app: Expo Router & TypeScript Şablonu](./my-app/)
 - **Özet:** Modern sekmeli (Tabs) yönlendirme yapısı, açık/koyu tema kontrolü ve TypeScript tip güvenliği.

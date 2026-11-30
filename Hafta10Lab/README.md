@@ -70,6 +70,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **`app/sepet.js`** | Sepet listesi, adet işlemleri, silme ve toplam tutar. |
 | **`components/UrunKarti.js`** | Tekrar kullanılabilir ürün kartı (`urun`, `onPress` props). |
 | **`context/SepetContext.js`** | Ortak sepet state'i, sepet fonksiyonları ve `useSepet` custom hook'u. |
+| **`constants/Renkler.js`** | Uygulamanın bordo–mavi renk paleti; bütün ekranlar renkleri buradan okur. |
 
 ### 🧮 Sepet Fonksiyonları (`SepetContext.js`)
 
@@ -136,6 +137,19 @@ Detay ekranı `sepeteEkle(urun)` çağırır, sepet ekranı `sepet` dizisini oku
 
 ---
 
+## 🎨 Renk Paleti
+
+Renkler `constants/Renkler.js` dosyasında tek yerde tutulur. Bordo, önceki projemdeki (Hafta 7-2 Kampüs Market) başlık rengiyle aynıdır.
+
+| Renk | Kod | Kullanıldığı Yer |
+| :--- | :--- | :--- |
+| Bordo | `#480507` | Başlık çubuğu, ana sayfa ve sepetteki üst bant, toplam tutar |
+| Mavi | `#1E40AF` | Butonlar, fiyatlar, yükleme göstergesi, adet düğmeleri |
+| Açık mavi zemin | `#EEF2F9` | Sayfa arka planı |
+| Beyaz | `#FFFFFF` | Ürün kartları, sepet butonu |
+
+---
+
 ## 🛠️ Kullanılan Teknolojiler
 
 - **Expo** (blank JavaScript şablonu) ve **Expo Go**
@@ -162,6 +176,8 @@ Hafta10Lab/
 │   └── UrunKarti.js        # Ürün kartı bileşeni
 ├── context/
 │   └── SepetContext.js     # Sepet state'i ve useSepet hook'u
+├── constants/
+│   └── Renkler.js          # Bordo–mavi renk paleti
 ├── assets/                 # Uygulama ikonları
 ├── screenshots/            # Ekran görüntüleri
 ├── app.json                # Expo ayarları (scheme: eticaretlab, expo-router eklentisi)

@@ -9,6 +9,8 @@ import {
   StyleSheet,
 } from 'react-native';
 
+import { Renkler } from '../constants/Renkler';
+
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useSepet } from '../context/SepetContext';
@@ -132,23 +134,23 @@ export default function SepetSayfasi() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f3f4f6',
+    backgroundColor: Renkler.zemin,
   },
 
   ustAlan: {
     padding: 16,
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.bordo,
   },
 
   baslik: {
     fontSize: 22,
     fontWeight: 'bold',
-    color: '#111827',
+    color: Renkler.beyaz,
   },
 
   altBaslik: {
     fontSize: 14,
-    color: '#6b7280',
+    color: Renkler.bordoAcik,
     marginTop: 5,
   },
 
@@ -158,10 +160,12 @@ const styles = StyleSheet.create({
 
   kart: {
     flexDirection: 'row',
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.kart,
     borderRadius: 10,
     padding: 12,
     marginBottom: 12,
+    borderWidth: 1,
+    borderColor: Renkler.cizgi,
   },
 
   resim: {
@@ -182,7 +186,7 @@ const styles = StyleSheet.create({
 
   fiyat: {
     fontSize: 16,
-    color: '#2563eb',
+    color: Renkler.mavi,
     fontWeight: 'bold',
     marginBottom: 10,
   },
@@ -198,13 +202,14 @@ const styles = StyleSheet.create({
     height: 32,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#e5e7eb',
+    backgroundColor: Renkler.maviAcik,
     borderRadius: 6,
   },
 
   adetButonYazi: {
     fontSize: 20,
     fontWeight: 'bold',
+    color: Renkler.mavi,
   },
 
   adet: {
@@ -213,15 +218,15 @@ const styles = StyleSheet.create({
   },
 
   sil: {
-    color: '#dc2626',
+    color: Renkler.hata,
     fontWeight: '600',
   },
 
   altAlan: {
     padding: 16,
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.kart,
     borderTopWidth: 1,
-    borderTopColor: '#e5e7eb',
+    borderTopColor: Renkler.cizgi,
   },
 
   toplam: {
@@ -229,17 +234,18 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     marginBottom: 12,
     textAlign: 'right',
+    color: Renkler.bordo,
   },
 
   alisverisButon: {
-    backgroundColor: '#2563eb',
+    backgroundColor: Renkler.mavi,
     borderRadius: 8,
     padding: 14,
     alignItems: 'center',
   },
 
   butonYazi: {
-    color: '#ffffff',
+    color: Renkler.beyaz,
     fontWeight: 'bold',
   },
 
@@ -252,7 +258,7 @@ const styles = StyleSheet.create({
 
   bosYazi: {
     fontSize: 18,
-    color: '#6b7280',
+    color: Renkler.metin,
     marginBottom: 20,
   },
 });

@@ -1,11 +1,23 @@
 import React from 'react';
 import { Stack } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
 import { SepetProvider } from '../context/SepetContext';
+import { Renkler } from '../constants/Renkler';
 
 export default function RootLayout() {
   return (
     <SepetProvider>
-      <Stack>
+      {/* Bordo başlığın üstünde saat / pil ikonları açık renk olsun */}
+      <StatusBar style="light" />
+
+      <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: Renkler.bordo },
+          headerTintColor: Renkler.beyaz,
+          headerTitleStyle: { fontWeight: '700' },
+          contentStyle: { backgroundColor: Renkler.zemin },
+        }}
+      >
         <Stack.Screen
           name="index"
           options={{ title: 'Ürünler' }}

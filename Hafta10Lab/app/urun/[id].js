@@ -10,6 +10,8 @@ import {
   StyleSheet,
 } from 'react-native';
 
+import { Renkler } from '../../constants/Renkler';
+
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import {
@@ -94,7 +96,7 @@ export default function UrunDetay() {
         {yukleniyor ? (
           <ActivityIndicator
             size="large"
-            color="#2563eb"
+            color={Renkler.mavi}
             style={styles.yukleme}
           />
         ) : hata ? (
@@ -169,7 +171,7 @@ export default function UrunDetay() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.kart,
   },
 
   yukleme: {
@@ -198,19 +200,19 @@ const styles = StyleSheet.create({
   baslik: {
     fontSize: 22,
     fontWeight: 'bold',
-    color: '#111827',
+    color: Renkler.baslik,
     marginBottom: 12,
   },
 
   fiyat: {
     fontSize: 23,
     fontWeight: 'bold',
-    color: '#2563eb',
+    color: Renkler.mavi,
     marginBottom: 12,
   },
 
   indirimKutusu: {
-    backgroundColor: '#ecfdf5',
+    backgroundColor: Renkler.basariZemin,
     borderRadius: 8,
     padding: 12,
     marginBottom: 12,
@@ -218,57 +220,58 @@ const styles = StyleSheet.create({
 
   indirimOrani: {
     fontSize: 15,
-    color: '#047857',
+    color: Renkler.basari,
     marginBottom: 4,
   },
 
   indirimliFiyat: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#047857',
+    color: Renkler.basari,
   },
 
   kategori: {
     fontSize: 15,
-    color: '#6b7280',
+    color: Renkler.metin,
     marginBottom: 8,
   },
 
   puan: {
     fontSize: 15,
-    color: '#6b7280',
+    color: Renkler.metin,
     marginBottom: 20,
   },
 
   aciklamaBaslik: {
     fontSize: 17,
     fontWeight: 'bold',
+    color: Renkler.bordo,
     marginBottom: 8,
   },
 
   aciklama: {
     fontSize: 15,
     lineHeight: 24,
-    color: '#374151',
+    color: Renkler.aciklama,
     marginBottom: 25,
   },
 
   buton: {
-    backgroundColor: '#2563eb',
+    backgroundColor: Renkler.mavi,
     padding: 16,
     borderRadius: 10,
     alignItems: 'center',
   },
 
   butonYazi: {
-    color: '#ffffff',
+    color: Renkler.beyaz,
     fontSize: 16,
     fontWeight: 'bold',
   },
 
   hata: {
     fontSize: 16,
-    color: '#dc2626',
+    color: Renkler.hata,
     textAlign: 'center',
   },
 });

@@ -8,6 +8,8 @@ import {
   StyleSheet,
 } from 'react-native';
 
+import { Renkler } from '../constants/Renkler';
+
 export default function UrunKarti({ urun, onPress }) {
   return (
     <Pressable
@@ -41,12 +43,12 @@ export default function UrunKarti({ urun, onPress }) {
 const styles = StyleSheet.create({
   kart: {
     flexDirection: 'row',
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.kart,
     borderRadius: 12,
     padding: 12,
     marginBottom: 12,
     borderWidth: 1,
-    borderColor: '#e5e7eb',
+    borderColor: Renkler.cizgi,
     alignItems: 'center',
   },
 
@@ -63,19 +65,19 @@ const styles = StyleSheet.create({
   baslik: {
     fontSize: 16,
     fontWeight: '600',
-    color: '#111827',
+    color: Renkler.baslik,
     marginBottom: 6,
   },
 
   puan: {
     fontSize: 14,
-    color: '#6b7280',
+    color: Renkler.metin,
     marginBottom: 6,
   },
 
   fiyat: {
     fontSize: 17,
     fontWeight: 'bold',
-    color: '#2563eb',
+    color: Renkler.mavi,
   },
 });

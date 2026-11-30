@@ -10,6 +10,8 @@ import {
   StyleSheet,
 } from 'react-native';
 
+import { Renkler } from '../constants/Renkler';
+
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 
@@ -81,7 +83,7 @@ export default function AnaSayfa() {
           style={styles.sepetButon}
           onPress={() => router.push('/sepet')}
         >
-          <Text style={styles.butonYazi}>
+          <Text style={styles.sepetButonYazi}>
             Sepetim ({toplamAdet})
           </Text>
         </Pressable>
@@ -90,7 +92,7 @@ export default function AnaSayfa() {
       <TextInput
         style={styles.aramaKutusu}
         placeholder="Ürün ara (ör. phone)"
-        placeholderTextColor="#9ca3af"
+        placeholderTextColor={Renkler.soluk}
         value={arama}
         onChangeText={setArama}
         autoCapitalize="none"
@@ -101,7 +103,7 @@ export default function AnaSayfa() {
       {yukleniyor ? (
         <ActivityIndicator
           size="large"
-          color="#2563eb"
+          color={Renkler.mavi}
           style={styles.yukleme}
         />
       ) : hata ? (
@@ -145,7 +147,7 @@ export default function AnaSayfa() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f3f4f6',
+    backgroundColor: Renkler.zemin,
   },
 
   ustAlan: {
@@ -153,38 +155,45 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
     padding: 16,
+    marginBottom: 12,
+    backgroundColor: Renkler.bordo,
   },
 
   baslik: {
     fontSize: 19,
     fontWeight: 'bold',
-    color: '#111827',
+    color: Renkler.beyaz,
     flex: 1,
   },
 
   sepetButon: {
-    backgroundColor: '#2563eb',
+    backgroundColor: Renkler.beyaz,
     paddingHorizontal: 16,
     paddingVertical: 10,
     borderRadius: 8,
   },
 
+  sepetButonYazi: {
+    color: Renkler.bordo,
+    fontWeight: 'bold',
+  },
+
   butonYazi: {
-    color: '#ffffff',
+    color: Renkler.beyaz,
     fontWeight: 'bold',
   },
 
   aramaKutusu: {
-    backgroundColor: '#ffffff',
+    backgroundColor: Renkler.kart,
     marginHorizontal: 16,
     marginBottom: 12,
     paddingHorizontal: 14,
     paddingVertical: 10,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: '#e5e7eb',
+    borderColor: Renkler.cizgi,
     fontSize: 15,
-    color: '#111827',
+    color: Renkler.baslik,
   },
 
   liste: {
@@ -204,19 +213,19 @@ const styles = StyleSheet.create({
   },
 
   hata: {
-    color: '#dc2626',
+    color: Renkler.hata,
     marginBottom: 16,
     textAlign: 'center',
   },
 
   bosYazi: {
     textAlign: 'center',
-    color: '#6b7280',
+    color: Renkler.metin,
     marginTop: 20,
   },
 
   tekrarButon: {
-    backgroundColor: '#2563eb',
+    backgroundColor: Renkler.mavi,
     padding: 12,
     borderRadius: 8,
   },

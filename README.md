@@ -19,6 +19,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **[Hafta 7 Lab](./Hafta7Lab/)** | Tema Uyumlu Günlük Plan Ekranı | Açık/koyu temaya göre kendiliğinden değişen özel bileşenlerle hazırlanmış günlük plan ekranı. | useColorScheme, Themed Bileşenler, Özel Hook | ✅ Tamamlandı |
 | **[Hafta 7 (2) Lab](./Hafta7_2Lab/)** | Kampüs Market Uygulaması | Ürün listesi, arama, ürün detayı ve ortak sepetten oluşan çok ekranlı alışveriş uygulaması. | Expo Router, Context API, FlatList, SafeAreaView | ✅ Tamamlandı |
 | **[Hafta 10 Lab](./Hafta10Lab/)** | API Tabanlı E-Ticaret Uygulaması | DummyJSON API'den ürün listeleme ve arama, dinamik ürün detayı, indirimli fiyat ve Context ile ortak sepet. | fetch, async/await, useEffect, Expo Router, Context API | ✅ Tamamlandı |
+| **[Hafta 11 Lab](./Hafta11Lab/)** | Akıllı Kampüs Sorun Bildirim | Kamera / galeriden fotoğraf, konum ve adres alma, kalıcı kayıt, arama / filtre ve haritalı detay ekranı. | expo-image-picker, expo-location, react-native-maps, AsyncStorage | ✅ Tamamlandı |
 | **[my-app](./my-app/)** | Expo Router & TypeScript Şablonu | TypeScript destekli, çift sekmeli, açık/koyu tema uyumlu başlangıç şablonu. | TypeScript, Expo Tabs, Themes | ✅ Tamamlandı |
 
 ---
@@ -72,6 +73,11 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | :---: | :---: | :---: |
 | <img src="./Hafta10Lab/screenshots/urun-listesi.jpeg" width="240" alt="Hafta 10 Ürün Listesi" /><br><sub><b>API'den Ürünler & Arama</b></sub> | <img src="./Hafta10Lab/screenshots/urun-detay.jpeg" width="240" alt="Hafta 10 Ürün Detayı" /><br><sub><b>Dinamik Detay & İndirimli Fiyat</b></sub> | <img src="./Hafta10Lab/screenshots/sepet.jpeg" width="240" alt="Hafta 10 Sepet" /><br><sub><b>Sepet & Toplam Tutar</b></sub> |
 
+### 📌 8. Hafta 11: Akıllı Kampüs Sorun Bildirim Uygulaması
+| Ana Sayfa | Yeni Bildirim | Bildirimlerim | Bildirim Detayı |
+| :---: | :---: | :---: | :---: |
+| <img src="./Hafta11Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 11 Ana Sayfa" /><br><sub><b>Sayaçlar & Menü</b></sub> | <img src="./Hafta11Lab/screenshots/konum-alindi.jpeg" width="200" alt="Hafta 11 Yeni Bildirim" /><br><sub><b>Fotoğraf & Konum</b></sub> | <img src="./Hafta11Lab/screenshots/bildirimler.jpeg" width="200" alt="Hafta 11 Bildirimlerim" /><br><sub><b>Arama & Filtre</b></sub> | <img src="./Hafta11Lab/screenshots/bildirim-harita.jpeg" width="200" alt="Hafta 11 Bildirim Detayı" /><br><sub><b>Detay & Harita</b></sub> |
+
 ---
 
 ## 🔍 Projelerin Detaylı İncelemesi
@@ -117,6 +123,10 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 ### 🔹 [Hafta 10 Lab: API Tabanlı E-Ticaret Uygulaması](./Hafta10Lab/)
 - **Özet:** Blank Expo şablonu + elle kurulan Expo Router ile hazırlanmış, ürünleri **DummyJSON** REST API'sinden çeken üç ekranlı uygulama: **Ürünler** (`/`), **Ürün detayı** (`/urun/[id]`) ve **Sepetim** (`/sepet`).
 - **Teknik Detaylar:** `fetch` + `async/await` + `try/catch/finally` ile yükleme / hata / veri durumları, `useEffect` ile veri çekme ve temizleme fonksiyonu, `useLocalSearchParams` ile dinamik ID, Fragment kullanımı, `useSepet` custom hook'u ile ortak sepet; öğrenci görevleri olarak kartta puan, `Sepetim (n)` sayacı, indirimli fiyat hesabı ve API üzerinden ürün arama.
+
+### 🔹 [Hafta 11 Lab: Akıllı Kampüs Sorun Bildirim Uygulaması](./Hafta11Lab/)
+- **Özet:** Kampüsteki sorunları fotoğraf, açıklama, kategori ve konumla bildiren dört ekranlı uygulama: **Ana sayfa** (`/`), **Yeni bildirim** (`/yeni-bildirim`), **Bildirimlerim** (`/bildirimler`) ve **Bildirim detayı** (`/bildirim/[id]`).
+- **Teknik Detaylar:** `expo-image-picker` ile kamera / galeri, `expo-location` ile izin, konum ve adres çözümleme (zaman sınırlı, takılmayan konum akışı), ortak izin fonksiyonu (reddedilince pencereyi yeniden açma, gerekirse ayarlara yönlendirme), `AsyncStorage` + `expo-file-system` ile kalıcı kayıt, `react-native-maps` ile harita ve `expo-haptics` ile titreşim.
 
 ### 🔹 [my-app: Expo Router & TypeScript Şablonu](./my-app/)
 - **Özet:** Modern sekmeli (Tabs) yönlendirme yapısı, açık/koyu tema kontrolü ve TypeScript tip güvenliği.

@@ -20,6 +20,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **[Hafta 7 (2) Lab](./Hafta7_2Lab/)** | Kampüs Market Uygulaması | Ürün listesi, arama, ürün detayı ve ortak sepetten oluşan çok ekranlı alışveriş uygulaması. | Expo Router, Context API, FlatList, SafeAreaView | ✅ Tamamlandı |
 | **[Hafta 10 Lab](./Hafta10Lab/)** | API Tabanlı E-Ticaret Uygulaması | DummyJSON API'den ürün listeleme ve arama, dinamik ürün detayı, indirimli fiyat ve Context ile ortak sepet. | fetch, async/await, useEffect, Expo Router, Context API | ✅ Tamamlandı |
 | **[Hafta 11 Lab](./Hafta11Lab/)** | Akıllı Kampüs Sorun Bildirim | Kamera / galeriden fotoğraf, konum ve adres alma, kalıcı kayıt, arama / filtre ve haritalı detay ekranı. | expo-image-picker, expo-location, react-native-maps, AsyncStorage | ✅ Tamamlandı |
+| **[Hafta 12 Lab](./Hafta12Lab/)** | FitTrack – Fiziksel Aktivite Takibi | Firebase Auth & Cloud Firestore, GPS rota haritası, sensörler, rozetler, istatistikler, su takibi ve hatırlatıcılar. | Firebase, expo-location, expo-sensors, expo-notifications, react-native-maps, react-native-svg | ✅ Tamamlandı |
 | **[my-app](./my-app/)** | Expo Router & TypeScript Şablonu | TypeScript destekli, çift sekmeli, açık/koyu tema uyumlu başlangıç şablonu. | TypeScript, Expo Tabs, Themes | ✅ Tamamlandı |
 
 ---
@@ -78,6 +79,11 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | :---: | :---: | :---: | :---: |
 | <img src="./Hafta11Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 11 Ana Sayfa" /><br><sub><b>Sayaçlar & Menü</b></sub> | <img src="./Hafta11Lab/screenshots/konum-alindi.jpeg" width="200" alt="Hafta 11 Yeni Bildirim" /><br><sub><b>Fotoğraf & Konum</b></sub> | <img src="./Hafta11Lab/screenshots/bildirimler.jpeg" width="200" alt="Hafta 11 Bildirimlerim" /><br><sub><b>Arama & Filtre</b></sub> | <img src="./Hafta11Lab/screenshots/bildirim-harita.jpeg" width="200" alt="Hafta 11 Bildirim Detayı" /><br><sub><b>Detay & Harita</b></sub> |
 
+### 📌 9. Hafta 12: FitTrack – Fiziksel Aktivite Takip Uygulaması
+| Ana Sayfa & Su Takibi | Canlı Aktivite & Rota | İstatistikler | Profil & VKİ |
+| :---: | :---: | :---: | :---: |
+| <img src="./Hafta12Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 12 Ana Sayfa" /><br><sub><b>Hedef Halkası & Su Takibi</b></sub> | <img src="./Hafta12Lab/screenshots/aktivite-rota.jpeg" width="200" alt="Hafta 12 Rota Haritası" /><br><sub><b>GPS Rota & Sensörler</b></sub> | <img src="./Hafta12Lab/screenshots/istatistikler.jpeg" width="200" alt="Hafta 12 İstatistikler" /><br><sub><b>Günlük/Haftalık/Aylık Grafik</b></sub> | <img src="./Hafta12Lab/screenshots/profil.jpeg" width="200" alt="Hafta 12 Profil" /><br><sub><b>Hedef, VKİ & Hatırlatıcılar</b></sub> |
+
 ---
 
 ## 🔍 Projelerin Detaylı İncelemesi
@@ -127,6 +133,10 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 ### 🔹 [Hafta 11 Lab: Akıllı Kampüs Sorun Bildirim Uygulaması](./Hafta11Lab/)
 - **Özet:** Kampüsteki sorunları fotoğraf, açıklama, kategori ve konumla bildiren dört ekranlı uygulama: **Ana sayfa** (`/`), **Yeni bildirim** (`/yeni-bildirim`), **Bildirimlerim** (`/bildirimler`) ve **Bildirim detayı** (`/bildirim/[id]`).
 - **Teknik Detaylar:** `expo-image-picker` ile kamera / galeri, `expo-location` ile izin, konum ve adres çözümleme (zaman sınırlı, takılmayan konum akışı), ortak izin fonksiyonu (reddedilince pencereyi yeniden açma, gerekirse ayarlara yönlendirme), `AsyncStorage` + `expo-file-system` ile kalıcı kayıt, `react-native-maps` ile harita ve `expo-haptics` ile titreşim.
+
+### 🔹 [Hafta 12 Lab: FitTrack – Fiziksel Aktivite Takip Uygulaması](./Hafta12Lab/)
+- **Özet:** Firebase Authentication ve Cloud Firestore altyapısıyla kullanıcı hesaplarını yöneten, yürüyüş / koşu / bisiklet aktivitelerini GPS, kronometre ve hareket sensörleriyle takip eden kapsamlı fitness uygulaması. Ekstra özellik olarak günlük su tüketimi takibi, periyodik su içme hatırlatıcısı, boy/kilo üzerinden VKİ (BMI) hesabı ve kiloya duyarlı kalori hesabı eklenmiştir.
+- **Teknik Detaylar:** Expo Router `(auth)` ve `(main)` gruplu navigasyon (5 ana sekme + gizli `istatistik` ve `sensorler` ekranları), Haversine formülü ve segmentli `react-native-maps` rota çizimi, `expo-sensors` (`Pedometer`, `Accelerometer`, `Gyroscope`), `expo-notifications` ile günlük aktivite / su / hedef / rozet bildirimleri, `react-native-svg` ile hedef halkası ve grafikler, Firestore `runTransaction` tabanlı rozet kazanma ve kullanıcı izolasyonlu güvenlik kuralları. Önceki projelerle uyumlu **bordo–mavi (`#480507` / `#1E40AF`)** renk paleti ve `.env` tabanlı Firebase yapılandırması kullanılmıştır.
 
 ### 🔹 [my-app: Expo Router & TypeScript Şablonu](./my-app/)
 - **Özet:** Modern sekmeli (Tabs) yönlendirme yapısı, açık/koyu tema kontrolü ve TypeScript tip güvenliği.

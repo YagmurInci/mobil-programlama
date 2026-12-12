@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "FitTrack",
+    "slug": "fittrack",
+    "version": "1.0.0",
+    "scheme": "fittrack",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#EEF2F9"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-status-bar",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "FitTrack aktivite mesafenizi hesaplamak için konumunuza erişmek istiyor."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "FitTrack hareket verilerinize erişmek istiyor."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "com.student.fittrack",
+      "permissions": [
+        "android.permission.ACTIVITY_RECOGNITION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.student.fittrack"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

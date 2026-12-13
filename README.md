@@ -20,7 +20,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **[Hafta 7 (2) Lab](./Hafta7_2Lab/)** | Kampüs Market Uygulaması | Ürün listesi, arama, ürün detayı ve ortak sepetten oluşan çok ekranlı alışveriş uygulaması. | Expo Router, Context API, FlatList, SafeAreaView | ✅ Tamamlandı |
 | **[Hafta 10 Lab](./Hafta10Lab/)** | API Tabanlı E-Ticaret Uygulaması | DummyJSON API'den ürün listeleme ve arama, dinamik ürün detayı, indirimli fiyat ve Context ile ortak sepet. | fetch, async/await, useEffect, Expo Router, Context API | ✅ Tamamlandı |
 | **[Hafta 11 Lab](./Hafta11Lab/)** | Akıllı Kampüs Sorun Bildirim | Kamera / galeriden fotoğraf, konum ve adres alma, kalıcı kayıt, arama / filtre ve haritalı detay ekranı. | expo-image-picker, expo-location, react-native-maps, AsyncStorage | ✅ Tamamlandı |
-| **[Hafta 12 Lab](./Hafta12Lab/)** | FitTrack – Fiziksel Aktivite Takibi | Firebase Auth & Cloud Firestore, GPS rota haritası, sensörler, rozetler, istatistikler, su takibi ve hatırlatıcılar. | Firebase, expo-location, expo-sensors, expo-notifications, react-native-maps, react-native-svg | ✅ Tamamlandı |
+| **[Hafta 12 Lab](./Hafta12Lab/)** | FitTrack – Fiziksel Aktivite Takibi | Firebase Auth & Cloud Firestore, GPS rota haritası, sensörler, rozetler, istatistikler, su takibi ve hatırlatıcılar. [🌐 Web sürümü](https://yagmurinci.github.io/mobil-programlama/) | Firebase, expo-location, expo-sensors, expo-notifications, react-native-maps, react-native-svg | ✅ Tamamlandı |
 | **[my-app](./my-app/)** | Expo Router & TypeScript Şablonu | TypeScript destekli, çift sekmeli, açık/koyu tema uyumlu başlangıç şablonu. | TypeScript, Expo Tabs, Themes | ✅ Tamamlandı |
 
 ---
@@ -137,6 +137,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 ### 🔹 [Hafta 12 Lab: FitTrack – Fiziksel Aktivite Takip Uygulaması](./Hafta12Lab/)
 - **Özet:** Firebase Authentication ve Cloud Firestore altyapısıyla kullanıcı hesaplarını yöneten, yürüyüş / koşu / bisiklet aktivitelerini GPS, kronometre ve hareket sensörleriyle takip eden kapsamlı fitness uygulaması. Ekstra özellik olarak günlük su tüketimi takibi, periyodik su içme hatırlatıcısı, boy/kilo üzerinden VKİ (BMI) hesabı ve kiloya duyarlı kalori hesabı eklenmiştir.
 - **Teknik Detaylar:** Expo Router `(auth)` ve `(main)` gruplu navigasyon (5 ana sekme + gizli `istatistik` ve `sensorler` ekranları), Haversine formülü ve segmentli `react-native-maps` rota çizimi, `expo-sensors` (`Pedometer`, `Accelerometer`, `Gyroscope`), `expo-notifications` ile günlük aktivite / su / hedef / rozet bildirimleri, `react-native-svg` ile hedef halkası ve grafikler, Firestore `runTransaction` tabanlı rozet kazanma ve kullanıcı izolasyonlu güvenlik kuralları. Önceki projelerle uyumlu **bordo–mavi (`#480507` / `#1E40AF`)** renk paleti ve `.env` tabanlı Firebase yapılandırması kullanılmıştır.
+- **Web Sürümü:** `react-native-web` ile tarayıcıya uyarlanıp GitHub Pages'te yayınlandı → **[yagmurinci.github.io/mobil-programlama](https://yagmurinci.github.io/mobil-programlama/)** (GPS, sensörler ve bildirimler yalnızca mobilde çalışır).
 
 ### 🔹 [my-app: Expo Router & TypeScript Şablonu](./my-app/)
 - **Özet:** Modern sekmeli (Tabs) yönlendirme yapısı, açık/koyu tema kontrolü ve TypeScript tip güvenliği.

@@ -8,6 +8,8 @@ Proje **TypeScript kullanılmadan**, yalnızca `.js` dosyalarıyla ve **Expo Rou
 
 Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 
+🌐 **Canlı web sürümü:** **[yagmurinci.github.io/mobil-programlama](https://yagmurinci.github.io/mobil-programlama/)** — tarayıcıdan hesap açıp uygulamayı deneyebilirsiniz (ayrıntılar: [Web Sürümü](#-web-sürümü-github-pages)).
+
 ---
 
 ## 📸 Ekran Görüntüleri
@@ -96,6 +98,39 @@ Ana Sekmeler ((main)/_layout.js)
 
 ---
 
+## 🌐 Web Sürümü (GitHub Pages)
+
+Uygulamanın tarayıcıda çalışan sürümü GitHub Pages üzerinde yayınlanmıştır:
+
+**🔗 https://yagmurinci.github.io/mobil-programlama/**
+
+| Özellik | Web'de |
+| :--- | :---: |
+| Giriş, kayıt, şifre sıfırlama (Firebase Auth) | ✅ |
+| Ana sayfa, su takibi, geçmiş, istatistikler, rozetler, profil (Firestore) | ✅ |
+| Manuel aktivite girişi | ✅ |
+| Rota haritası | ⚠️ Harita yerine rota özeti ve *Google Haritalar'da aç* düğmesi |
+| Canlı GPS takibi, adım sayar, ivmeölçer, jiroskop | ❌ Yalnızca mobil uygulamada |
+| Yerel bildirimler ve hatırlatıcılar | ❌ Yalnızca mobil uygulamada |
+
+**Web için yapılan uyarlamalar:**
+- **`config/firebase.js`:** `getReactNativePersistence` web'de bulunmadığı için tarayıcıda `getAuth` kullanılır; oturum tarayıcının kendi depolamasında (IndexedDB) saklanır.
+- **`components/RotaHaritasi.web.js`:** `react-native-maps` web'i desteklemez. Metro, web derlemesinde `.web.js` uzantılı bu dosyayı otomatik seçer; mobilde asıl harita bileşeni kullanılmaya devam eder.
+- **`utils/webAlert.js`:** `react-native-web`'de `Alert.alert` hiçbir şey göstermez. Web'de uyarılar tarayıcının `alert` / `confirm` pencereleriyle gösterilir (ör. silme ve çıkış onayı).
+- **`services/notificationService.js`:** Planlanmış yerel bildirimler tarayıcıda desteklenmediği için web'de fonksiyonlar `false` döner.
+- **`app.json`:** Site bir alt adreste (`/mobil-programlama`) yayınlandığı için `experiments.baseUrl` ayarı ve tek sayfalık uygulama çıktısı (`web.output: "single"`) kullanılır.
+
+**Yayınlama / güncelleme:**
+```bash
+cd Hafta12Lab/fittrack
+npm run deploy
+```
+`predeploy` adımı `expo export -p web` ile `dist` klasörünü üretir; `scripts/deploy-web.js` bu klasörü `.nojekyll` ve `404.html` (alt sayfada yenileyince uygulamanın açılması için) dosyalarıyla birlikte `gh-pages` dalına gönderir. GitHub Pages siteyi birkaç dakika içinde günceller.
+
+> 🔐 `.env` dosyası depoya gönderilmez. Ancak `EXPO_PUBLIC_` ile başlayan Firebase web ayarları, derleme sırasında sitenin JavaScript koduna gömülür ve tarayıcıda görülebilir. Bu Firebase web uygulamalarında normaldir; verileri koruyan şey aşağıdaki **Firestore güvenlik kurallarıdır**.
+
+---
+
 ## 🔥 Firebase Mimarisi ve Güvenlik Kuralları
 
 Veriler Cloud Firestore altında kullanıcı bazlı izole edilir:
@@ -154,13 +189,16 @@ service cloud.firestore {
 | **`components/UI.js`** | Ortak `Sayfa`, `Baslik`, `Yazi`, `Alan`, `Kart`, `Buton`, `Yukleniyor` bileşenleri |
 | **`components/HedefGostergesi.js`** | `react-native-svg` tabanlı dairesel adım hedefi göstergesi |
 | **`components/RotaHaritasi.js`** | `react-native-maps` ile segmentli rota ve başlangıç/son konum işaretçileri |
-| **`config/firebase.js`** | Firebase App, AsyncStorage kalıcılıklı Auth ve Firestore bağlantısı |
+| **`components/RotaHaritasi.web.js`** | Web sürümünde harita yerine rota özeti ve Google Haritalar bağlantısı |
+| **`config/firebase.js`** | Firebase App, Auth (mobilde AsyncStorage, web'de tarayıcı kalıcılığı) ve Firestore bağlantısı |
 | **`constants/theme.js` & `badges.js`** | Pastel renk paleti, font sabitleri ve rozet kazanım kuralları |
 | **`context/AuthContext.js`** | Uygulama geneli kullanıcı oturum durumu (`useAuth`) |
 | **`hooks/useFitTrack.js` & `useWorkout.js`** | Canlı Firestore dinleyicileri ve GPS/Pedometer/kronometre yönetimi |
 | **`services/firestoreService.js`** | Firestore CRUD ve transaction ile rozet kaydetme işlemleri |
 | **`services/notificationService.js`** | Günlük aktivite, periyodik su hatırlatıcısı, anlık hedef/rozet ve test bildirimleri |
 | **`utils/calculations.js`** | Tarih, süre, Haversine mesafe, hız, MET tabanlı kalori ve VKİ hesaplamaları |
+| **`utils/webAlert.js`** | Web'de `Alert.alert` çağrılarını tarayıcı `alert` / `confirm` pencerelerine yönlendirir |
+| **`scripts/deploy-web.js`** | `dist` klasörünü GitHub Pages için `gh-pages` dalına gönderir |
 
 ---
 
@@ -206,6 +244,7 @@ Renkler `constants/theme.js` dosyasında tek yerde tutulur. Bordo (`#480507`) ve
 - **expo-notifications** & **expo-haptics** — günlük aktivite, periyodik su hatırlatıcısı, anlık bildirim ve dokunsal geri bildirim
 - **react-native-svg** — dairesel hedef göstergesi ve istatistik çubuk grafikleri
 - **expo-font** (`MarckScript_400Regular`, `Andika_400Regular`, `Andika_700Bold`) & `@expo/vector-icons`
+- **react-native-web** & **GitHub Pages** — tarayıcı sürümü ve yayınlama
 
 ---
 
@@ -233,7 +272,8 @@ Hafta12Lab/
 │   ├── components/
 │   │   ├── UI.js
 │   │   ├── HedefGostergesi.js
-│   │   └── RotaHaritasi.js
+│   │   ├── RotaHaritasi.js
+│   │   └── RotaHaritasi.web.js     # Web için harita yerine özet
 │   ├── config/
 │   │   └── firebase.js
 │   ├── constants/
@@ -248,7 +288,10 @@ Hafta12Lab/
 │   │   ├── firestoreService.js
 │   │   └── notificationService.js
 │   ├── utils/
-│   │   └── calculations.js
+│   │   ├── calculations.js
+│   │   └── webAlert.js             # Web'de Alert desteği
+│   ├── scripts/
+│   │   └── deploy-web.js           # GitHub Pages yayınlama
 │   ├── assets/
 │   ├── .env.example
 │   ├── app.json
@@ -280,6 +323,8 @@ Hafta12Lab/
 
 4. Terminaldeki QR kodu fiziksel cihazınızdaki **Expo Go** uygulaması ile okutun.
 
+5. **(İsteğe bağlı) Web sürümü:** Tarayıcıda denemek için `npx expo start --web`, GitHub Pages'e yayınlamak için `npm run deploy` çalıştırın.
+
 > Not: Android Expo Go üzerinde sistem adım sayarı kısıtlı çalışabilir; aktivite ekranı manuel adım girişini de desteklemektedir. GPS takibi uygulama ön plandayken çalışır.
 
 ### Sık Karşılaşılan Hatalar
@@ -289,3 +334,5 @@ Hafta12Lab/
 | Adım sayar 0 gösteriyor | Android Expo Go kısıtı olabilir; aktiviteyi bitirirken veya manuel modda adım sayısını elle girin. |
 | GPS rotası çizilmiyor | Konum iznini ve cihaz konum servisini açın; açık alanda birkaç metre hareket edin. |
 | Bildirim görünmüyor | Cihaz bildirim izinlerini onaylayın; Profil ekranındaki test butonlarıyla doğrulayın. |
+| Web sürümünde giriş hatası | Google Cloud'da API anahtarı yalnızca mobil uygulamaya kısıtlıysa `yagmurinci.github.io` adresini izinli adreslere ekleyin. |
+| Web sitesi güncellenmedi | `npm run deploy` sonrası birkaç dakika bekleyip sayfayı yenileyin (Ctrl+F5). |

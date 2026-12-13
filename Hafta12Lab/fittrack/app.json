@@ -41,7 +41,11 @@
       "bundleIdentifier": "com.student.fittrack"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/mobil-programlama"
     }
   }
 }

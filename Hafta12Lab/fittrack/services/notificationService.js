@@ -3,7 +3,11 @@ import * as Notifications from 'expo-notifications';
 
 const CHANNEL = 'fittrack';
 
-Notifications.setNotificationHandler({
+// Yerel (planlanmış) bildirimler tarayıcıda desteklenmez.
+// Web sürümünde bildirim fonksiyonları sessizce false döner.
+const WEB = Platform.OS === 'web';
+
+if (!WEB) Notifications.setNotificationHandler({
   handleNotification: async () => ({
     shouldShowBanner: true,
     shouldShowList: true,
@@ -13,6 +17,7 @@ Notifications.setNotificationHandler({
 });
 
 export async function bildirimIzniAl() {
+  if (WEB) return false;
   if (Platform.OS === 'android') {
     await Notifications.setNotificationChannelAsync(
       CHANNEL,
@@ -55,14 +60,17 @@ async function cancelByKind(uid, kind) {
 
 // Sadece bu uygulamanın planlanmış aktivite hatırlatmalarını sil.
 export async function hatirlaticiIptal(uid) {
+  if (WEB) return;
   await cancelByKind(uid, 'fittrack-reminder');
 }
 
 export async function suHatirlaticiIptal(uid) {
+  if (WEB) return;
   await cancelByKind(uid, 'fittrack-water');
 }
 
 export async function suHatirlaticiAyarla(uid, intervalHours = 2) {
+  if (WEB) return false;
   const granted = await bildirimIzniAl();
 
   if (!granted) return false;
@@ -92,6 +100,7 @@ export async function suHatirlaticiAyarla(uid, intervalHours = 2) {
 }
 
 export async function suTestBildirimi() {
+  if (WEB) return false;
   const granted = await bildirimIzniAl();
 
   if (!granted) return false;
@@ -113,6 +122,7 @@ export async function suTestBildirimi() {
 }
 
 export async function hatirlaticiAyarla(uid, hour, minute) {
+  if (WEB) return false;
   const granted = await bildirimIzniAl();
 
   if (!granted) return false;
@@ -142,6 +152,7 @@ export async function hatirlaticiAyarla(uid, hour, minute) {
 
 // Hedef ve rozet bildirimleri
 export async function anlikBildirim(title, body) {
+  if (WEB) return false;
   const permission =
     await Notifications.getPermissionsAsync();
 
@@ -159,6 +170,7 @@ export async function anlikBildirim(title, body) {
 
 // Test amacıyla 5 saniye sonra bildirim
 export async function testBildirimi() {
+  if (WEB) return false;
   const granted = await bildirimIzniAl();
 
   if (!granted) return false;

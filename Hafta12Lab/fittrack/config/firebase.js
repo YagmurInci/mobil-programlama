@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+
 import {
   initializeApp,
   getApp,
@@ -31,16 +33,22 @@ const app = getApps().length
 
 let auth;
 
-try {
-  auth = initializeAuth(app, {
-    persistence:
-      getReactNativePersistence(AsyncStorage),
-  });
-} catch (error) {
-  if (error.code === 'auth/already-initialized') {
-    auth = getAuth(app);
-  } else {
-    throw error;
+if (Platform.OS === 'web') {
+  // Tarayıcıda Firebase oturumu kendi yöntemiyle (IndexedDB) saklar;
+  // getReactNativePersistence web sürümünde bulunmaz.
+  auth = getAuth(app);
+} else {
+  try {
+    auth = initializeAuth(app, {
+      persistence:
+        getReactNativePersistence(AsyncStorage),
+    });
+  } catch (error) {
+    if (error.code === 'auth/already-initialized') {
+      auth = getAuth(app);
+    } else {
+      throw error;
+    }
   }
 }
 

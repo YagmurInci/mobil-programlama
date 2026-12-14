@@ -14,19 +14,22 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 
 ## 📸 Ekran Görüntüleri
 
-> Görüntüler uygulamanın [web sürümünden](https://yagmurinci.github.io/mobil-programlama/) telefon ekranı boyutunda alınmıştır. Canlı GPS takibi, rota haritası ve sensör ekranları yalnızca mobil uygulamada çalıştığı için bu görüntülerde yer almaz.
-
-<p align="center"><img src="./screenshots/kolaj.jpeg" width="820" alt="FitTrack ekran kolajı" /></p>
+> 💡 Ekran görüntülerini `Hafta12Lab/screenshots/` klasörüne aşağıdaki dosya adlarıyla eklediğinizde görseller burada otomatik olarak görünecektir.
 
 ### 🔐 Giriş, Kayıt ve Ana Sayfa
-| Giriş Ekranı | Kayıt Ekranı | Ana Sayfa | Su Takibi |
+| Giriş Ekranı | Kayıt Ekranı | Ana Sayfa (Dashboard) | Su Takibi Kartı |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve şifre sıfırlama</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Su takibi ve hızlı işlemler</b></sub> |
+| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve şifre sıfırlama</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Hidrasyon takibi ve hatırlatıcı durumu</b></sub> |
 
-### 🏃 Aktivite, Geçmiş, İstatistikler, Rozetler ve Profil
-| Aktivite Takibi | Aktivite Geçmişi | İstatistikler | Başarı Rozetleri | Profil |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/aktivite-hazir.jpeg" width="200" alt="Aktivite Takibi" /><br><sub><b>Şekil 5: Tür seçimi ve sayaçlar</b></sub> | <img src="./screenshots/gecmis.jpeg" width="200" alt="Aktivite Geçmişi" /><br><sub><b>Şekil 6: Filtre, düzenleme ve silme</b></sub> | <img src="./screenshots/istatistikler.jpeg" width="200" alt="İstatistik Grafikleri" /><br><sub><b>Şekil 7: Günlük kalori grafiği</b></sub> | <img src="./screenshots/rozetler.jpeg" width="200" alt="Başarı Rozetleri" /><br><sub><b>Şekil 8: Kazanılan ve kilitli rozetler</b></sub> | <img src="./screenshots/profil.jpeg" width="200" alt="Profil ve Ayarlar" /><br><sub><b>Şekil 9: Hedef, boy/kilo ve ayarlar</b></sub> |
+### 🏃 Canlı Aktivite, GPS Haritası ve Sensörler
+| Aktivite Başlatma | Canlı Takip ve Sayaçlar | GPS Rota Haritası | Canlı Sensörler |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/aktivite-hazir.jpeg" width="200" alt="Aktivite Seçimi" /><br><sub><b>Şekil 5: Tür seçimi ve manuel giriş</b></sub> | <img src="./screenshots/aktivite-canli.jpeg" width="200" alt="Canlı Aktivite" /><br><sub><b>Şekil 6: Süre, mesafe, hız ve kalori</b></sub> | <img src="./screenshots/aktivite-rota.jpeg" width="200" alt="GPS Rota Haritası" /><br><sub><b>Şekil 7: Segmentli canlı rota çizimi</b></sub> | <img src="./screenshots/sensorler.jpeg" width="200" alt="Canlı Sensörler" /><br><sub><b>Şekil 8: Pedometer, ivmeölçer ve jiroskop</b></sub> |
+
+### 📋 Geçmiş, İstatistikler, Rozetler ve Profil
+| Aktivite Geçmişi | İstatistik Grafikleri | Başarı Rozetleri | Profil ve Hatırlatıcılar |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/gecmis.jpeg" width="200" alt="Aktivite Geçmişi" /><br><sub><b>Şekil 9: Filtreleme, düzenleme ve silme</b></sub> | <img src="./screenshots/istatistikler.jpeg" width="200" alt="İstatistik Grafikleri" /><br><sub><b>Şekil 10: Günlük / haftalık / aylık grafik</b></sub> | <img src="./screenshots/rozetler.jpeg" width="200" alt="Başarı Rozetleri" /><br><sub><b>Şekil 11: Kazanılan ve kilitli rozetler</b></sub> | <img src="./screenshots/profil.jpeg" width="200" alt="Profil ve Ayarlar" /><br><sub><b>Şekil 12: Hedef, VKİ ve bildirim ayarları</b></sub> |
 
 ---
 

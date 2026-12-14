@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import { Tabs, Redirect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 
@@ -38,6 +39,12 @@ export default function MainLayout() {
         tabBarStyle: {
           backgroundColor: COLORS.surface,
           borderTopColor: COLORS.border,
+          // Web'de Andika yazı tipi etiketlerin altını kestiği için
+          // alt menü biraz yükseltilir.
+          ...(Platform.OS === 'web' && {
+            height: 60,
+            paddingBottom: 6,
+          }),
         },
         tabBarActiveTintColor: COLORS.secondary,
         tabBarInactiveTintColor: COLORS.muted,
@@ -83,7 +90,11 @@ export default function MainLayout() {
         name="sensorler"
         options={{
           title: 'Sensörler',
-          href: null,
+          // Sekme düğmesi gizlenir ama ekran açılabilir kalır.
+          // (SDK 58'de href: null ekranı tamamen kapatıp ana
+          // sekmeye yönlendiriyor.)
+          tabBarButton: () => null,
+          tabBarItemStyle: { display: 'none' },
         }}
       />
 
@@ -91,7 +102,11 @@ export default function MainLayout() {
         name="istatistik"
         options={{
           title: 'İstatistikler',
-          href: null,
+          // Sekme düğmesi gizlenir ama ekran açılabilir kalır.
+          // (SDK 58'de href: null ekranı tamamen kapatıp ana
+          // sekmeye yönlendiriyor.)
+          tabBarButton: () => null,
+          tabBarItemStyle: { display: 'none' },
         }}
       />
     </Tabs>

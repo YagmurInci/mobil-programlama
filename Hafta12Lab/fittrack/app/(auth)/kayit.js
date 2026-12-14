@@ -14,6 +14,7 @@ import {
 } from 'firebase/firestore';
 
 import { auth, db } from '../../config/firebase';
+import { authHataMesaji } from '../../utils/firebaseHata';
 import { useAuth } from '../../context/AuthContext';
 import { COLORS } from '../../constants/theme';
 
@@ -88,7 +89,7 @@ export default function Kayit() {
       Alert.alert(
         created
           ? 'Hesap oluşturuldu. Profil bilgilerinizi profil ekranından tamamlayınız.'
-          : 'Hesap oluşturulamadı.'
+          : authHataMesaji(error, 'Hesap oluşturulamadı.')
       );
     } finally {
       setBusy(false);

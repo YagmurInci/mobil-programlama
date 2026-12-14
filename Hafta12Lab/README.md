@@ -14,22 +14,19 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 
 ## 📸 Ekran Görüntüleri
 
-> 💡 Ekran görüntülerini `Hafta12Lab/screenshots/` klasörüne aşağıdaki dosya adlarıyla eklediğinizde görseller burada otomatik olarak görünecektir.
+> Görüntüler uygulamanın [web sürümünden](https://yagmurinci.github.io/mobil-programlama/) telefon ekranı boyutunda alınmıştır. Canlı GPS takibi, rota haritası ve sensör ekranları yalnızca mobil uygulamada çalıştığı için bu görüntülerde yer almaz.
+
+<p align="center"><img src="./screenshots/kolaj.jpeg" width="820" alt="FitTrack ekran kolajı" /></p>
 
 ### 🔐 Giriş, Kayıt ve Ana Sayfa
-| Giriş Ekranı | Kayıt Ekranı | Ana Sayfa (Dashboard) | Su Takibi Kartı |
+| Giriş Ekranı | Kayıt Ekranı | Ana Sayfa | Su Takibi |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve şifre sıfırlama</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Hidrasyon takibi ve hatırlatıcı durumu</b></sub> |
+| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve şifre sıfırlama</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Su takibi ve hızlı işlemler</b></sub> |
 
-### 🏃 Canlı Aktivite, GPS Haritası ve Sensörler
-| Aktivite Başlatma | Canlı Takip ve Sayaçlar | GPS Rota Haritası | Canlı Sensörler |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/aktivite-hazir.jpeg" width="200" alt="Aktivite Seçimi" /><br><sub><b>Şekil 5: Tür seçimi ve manuel giriş</b></sub> | <img src="./screenshots/aktivite-canli.jpeg" width="200" alt="Canlı Aktivite" /><br><sub><b>Şekil 6: Süre, mesafe, hız ve kalori</b></sub> | <img src="./screenshots/aktivite-rota.jpeg" width="200" alt="GPS Rota Haritası" /><br><sub><b>Şekil 7: Segmentli canlı rota çizimi</b></sub> | <img src="./screenshots/sensorler.jpeg" width="200" alt="Canlı Sensörler" /><br><sub><b>Şekil 8: Pedometer, ivmeölçer ve jiroskop</b></sub> |
-
-### 📋 Geçmiş, İstatistikler, Rozetler ve Profil
-| Aktivite Geçmişi | İstatistik Grafikleri | Başarı Rozetleri | Profil ve Hatırlatıcılar |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/gecmis.jpeg" width="200" alt="Aktivite Geçmişi" /><br><sub><b>Şekil 9: Filtreleme, düzenleme ve silme</b></sub> | <img src="./screenshots/istatistikler.jpeg" width="200" alt="İstatistik Grafikleri" /><br><sub><b>Şekil 10: Günlük / haftalık / aylık grafik</b></sub> | <img src="./screenshots/rozetler.jpeg" width="200" alt="Başarı Rozetleri" /><br><sub><b>Şekil 11: Kazanılan ve kilitli rozetler</b></sub> | <img src="./screenshots/profil.jpeg" width="200" alt="Profil ve Ayarlar" /><br><sub><b>Şekil 12: Hedef, VKİ ve bildirim ayarları</b></sub> |
+### 🏃 Aktivite, Geçmiş, İstatistikler, Rozetler ve Profil
+| Aktivite Takibi | Aktivite Geçmişi | İstatistikler | Başarı Rozetleri | Profil |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/aktivite-hazir.jpeg" width="200" alt="Aktivite Takibi" /><br><sub><b>Şekil 5: Tür seçimi ve sayaçlar</b></sub> | <img src="./screenshots/gecmis.jpeg" width="200" alt="Aktivite Geçmişi" /><br><sub><b>Şekil 6: Filtre, düzenleme ve silme</b></sub> | <img src="./screenshots/istatistikler.jpeg" width="200" alt="İstatistik Grafikleri" /><br><sub><b>Şekil 7: Günlük kalori grafiği</b></sub> | <img src="./screenshots/rozetler.jpeg" width="200" alt="Başarı Rozetleri" /><br><sub><b>Şekil 8: Kazanılan ve kilitli rozetler</b></sub> | <img src="./screenshots/profil.jpeg" width="200" alt="Profil ve Ayarlar" /><br><sub><b>Şekil 9: Hedef, boy/kilo ve ayarlar</b></sub> |
 
 ---
 
@@ -62,6 +59,7 @@ Ana Sekmeler ((main)/_layout.js)
 ### 🔐 Kimlik Doğrulama (`app/(auth)/giris.js`, `app/(auth)/kayit.js`)
 - **Kayıt:** Ad, e-posta ve şifre (en az 6 karakter) doğrulanır; `createUserWithEmailAndPassword` sonrası `updateProfile` ve Firestore `users/{uid}` dokümanı oluşturulur.
 - **Giriş & Şifre Sıfırlama:** `signInWithEmailAndPassword` ve `sendPasswordResetEmail` ile güvenli oturum ve şifre sıfırlama desteği.
+- **Anlaşılır Hata Mesajları:** `utils/firebaseHata.js` Firebase hata kodlarını Türkçeye çevirir. Hatalı girişte formun içinde *"E-posta adresi veya şifre hatalı."* uyarısı görünür; çok fazla deneme, bağlantı hatası ve kayıtlı e-posta gibi durumlar için de ayrı mesajlar vardır.
 - **Oturum Kalıcılığı:** `config/firebase.js` içinde `AsyncStorage` tabanlı `getReactNativePersistence` kullanılır.
 
 ### 🏠 Ana Sayfa (`app/(main)/dashboard.js`)
@@ -197,6 +195,7 @@ service cloud.firestore {
 | **`services/firestoreService.js`** | Firestore CRUD ve transaction ile rozet kaydetme işlemleri |
 | **`services/notificationService.js`** | Günlük aktivite, periyodik su hatırlatıcısı, anlık hedef/rozet ve test bildirimleri |
 | **`utils/calculations.js`** | Tarih, süre, Haversine mesafe, hız, MET tabanlı kalori ve VKİ hesaplamaları |
+| **`utils/firebaseHata.js`** | Firebase Auth hata kodlarını Türkçe kullanıcı mesajlarına çevirir |
 | **`utils/webAlert.js`** | Web'de `Alert.alert` çağrılarını tarayıcı `alert` / `confirm` pencerelerine yönlendirir |
 | **`scripts/deploy-web.js`** | `dist` klasörünü GitHub Pages için `gh-pages` dalına gönderir |
 
@@ -289,6 +288,7 @@ Hafta12Lab/
 │   │   └── notificationService.js
 │   ├── utils/
 │   │   ├── calculations.js
+│   │   ├── firebaseHata.js         # Türkçe giriş/kayıt hata mesajları
 │   │   └── webAlert.js             # Web'de Alert desteği
 │   ├── scripts/
 │   │   └── deploy-web.js           # GitHub Pages yayınlama

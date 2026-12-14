@@ -82,7 +82,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 ### 📌 9. Hafta 12: FitTrack – Fiziksel Aktivite Takip Uygulaması
 | Ana Sayfa & Su Takibi | Canlı Aktivite & Rota | İstatistikler | Profil & VKİ |
 | :---: | :---: | :---: | :---: |
-| <img src="./Hafta12Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 12 Ana Sayfa" /><br><sub><b>Hedef Halkası & Su Takibi</b></sub> | <img src="./Hafta12Lab/screenshots/aktivite-rota.jpeg" width="200" alt="Hafta 12 Rota Haritası" /><br><sub><b>GPS Rota & Sensörler</b></sub> | <img src="./Hafta12Lab/screenshots/istatistikler.jpeg" width="200" alt="Hafta 12 İstatistikler" /><br><sub><b>Günlük/Haftalık/Aylık Grafik</b></sub> | <img src="./Hafta12Lab/screenshots/profil.jpeg" width="200" alt="Hafta 12 Profil" /><br><sub><b>Hedef, VKİ & Hatırlatıcılar</b></sub> |
+| <img src="./Hafta12Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 12 Ana Sayfa" /><br><sub><b>Hedef Halkası & Su Takibi</b></sub> | <img src="./Hafta12Lab/screenshots/aktivite-hazir.jpeg" width="200" alt="Hafta 12 Aktivite Takibi" /><br><sub><b>Aktivite Takibi & Sayaçlar</b></sub> | <img src="./Hafta12Lab/screenshots/istatistikler.jpeg" width="200" alt="Hafta 12 İstatistikler" /><br><sub><b>Günlük/Haftalık/Aylık Grafik</b></sub> | <img src="./Hafta12Lab/screenshots/profil.jpeg" width="200" alt="Hafta 12 Profil" /><br><sub><b>Hedef, VKİ & Hatırlatıcılar</b></sub> |
 
 ---
 

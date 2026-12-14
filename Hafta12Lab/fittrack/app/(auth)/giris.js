@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Alert } from 'react-native';
+import { Alert, View } from 'react-native';
 import { useRouter } from 'expo-router';
 
 import {
@@ -9,6 +9,7 @@ import {
 
 import { auth } from '../../config/firebase';
 import { COLORS } from '../../constants/theme';
+import { authHataMesaji } from '../../utils/firebaseHata';
 
 import {
   Sayfa,
@@ -25,13 +26,16 @@ export default function Giris() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
+  // Hatalı girişte formun içinde gösterilen mesaj.
+  const [hata, setHata] = useState('');
 
   async function girisYap() {
     if (!email.trim() || !password) {
-      Alert.alert('E-posta ve şifrenizi giriniz.');
+      setHata('E-posta adresinizi ve şifrenizi giriniz.');
       return;
     }
 
+    setHata('');
     setBusy(true);
 
     try {
@@ -41,9 +45,11 @@ export default function Giris() {
         password
       );
     } catch (error) {
-      Alert.alert(
-        'Giriş başarısız',
-        'Bilgilerinizi ve internet bağlantınızı kontrol ediniz.'
+      setHata(
+        authHataMesaji(
+          error,
+          'Giriş yapılamadı. Bilgilerinizi ve internet bağlantınızı kontrol ediniz.'
+        )
       );
     } finally {
       setBusy(false);
@@ -69,7 +75,7 @@ export default function Giris() {
         'Adres uygunsa şifre sıfırlama bağlantısı gönderilecektir.'
       );
     } catch (error) {
-      Alert.alert('İşlem tamamlanamadı.');
+      Alert.alert('Şifre sıfırlama', authHataMesaji(error));
     } finally {
       setBusy(false);
     }
@@ -97,7 +103,10 @@ export default function Giris() {
         <Alan
           etiket="E-posta adresi"
           value={email}
-          onChangeText={setEmail}
+          onChangeText={metin => {
+            setEmail(metin);
+            setHata('');
+          }}
           autoCapitalize="none"
           keyboardType="email-address"
         />
@@ -105,9 +114,26 @@ export default function Giris() {
         <Alan
           etiket="Şifre"
           value={password}
-          onChangeText={setPassword}
+          onChangeText={metin => {
+            setPassword(metin);
+            setHata('');
+          }}
           secureTextEntry
         />
+
+        {hata ? (
+          <View style={{
+            backgroundColor: '#FDECEC',
+            borderColor: COLORS.danger,
+            borderWidth: 1,
+            borderRadius: 12,
+            padding: 12,
+          }}>
+            <Yazi bold style={{ color: COLORS.danger }}>
+              {hata}
+            </Yazi>
+          </View>
+        ) : null}
 
         <Buton
           baslik={busy ? 'İşlem yapılıyor...' : 'Giriş Yap'}

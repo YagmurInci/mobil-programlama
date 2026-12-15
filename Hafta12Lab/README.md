@@ -14,12 +14,10 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 
 ## 📸 Ekran Görüntüleri
 
-> 💡 Ekran görüntülerini `Hafta12Lab/screenshots/` klasörüne aşağıdaki dosya adlarıyla eklediğinizde görseller burada otomatik olarak görünecektir.
-
 ### 🔐 Giriş, Kayıt ve Ana Sayfa
 | Giriş Ekranı | Kayıt Ekranı | Ana Sayfa (Dashboard) | Su Takibi Kartı |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve şifre sıfırlama</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Hidrasyon takibi ve hatırlatıcı durumu</b></sub> |
+| <img src="./screenshots/giris.jpeg" width="200" alt="FitTrack Giriş Ekranı" /><br><sub><b>Şekil 1: Giriş ve hatalı şifre uyarısı</b></sub> | <img src="./screenshots/kayit.jpeg" width="200" alt="FitTrack Kayıt Ekranı" /><br><sub><b>Şekil 2: Yeni hesap oluşturma</b></sub> | <img src="./screenshots/ana-sayfa.jpeg" width="200" alt="FitTrack Ana Sayfa" /><br><sub><b>Şekil 3: Günlük adım halkası ve özet</b></sub> | <img src="./screenshots/su-takibi.jpeg" width="200" alt="Günlük Su Takibi" /><br><sub><b>Şekil 4: Hidrasyon takibi ve hatırlatıcı durumu</b></sub> |
 
 ### 🏃 Canlı Aktivite, GPS Haritası ve Sensörler
 | Aktivite Başlatma | Canlı Takip ve Sayaçlar | GPS Rota Haritası | Canlı Sensörler |
@@ -30,6 +28,11 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | Aktivite Geçmişi | İstatistik Grafikleri | Başarı Rozetleri | Profil ve Hatırlatıcılar |
 | :---: | :---: | :---: | :---: |
 | <img src="./screenshots/gecmis.jpeg" width="200" alt="Aktivite Geçmişi" /><br><sub><b>Şekil 9: Filtreleme, düzenleme ve silme</b></sub> | <img src="./screenshots/istatistikler.jpeg" width="200" alt="İstatistik Grafikleri" /><br><sub><b>Şekil 10: Günlük / haftalık / aylık grafik</b></sub> | <img src="./screenshots/rozetler.jpeg" width="200" alt="Başarı Rozetleri" /><br><sub><b>Şekil 11: Kazanılan ve kilitli rozetler</b></sub> | <img src="./screenshots/profil.jpeg" width="200" alt="Profil ve Ayarlar" /><br><sub><b>Şekil 12: Hedef, VKİ ve bildirim ayarları</b></sub> |
+
+### ➕ Kayıt, Özet ve Hatırlatıcılar
+| Buluta Kaydetme | Genel Toplam ve Tür Dağılımı | Günlük Aktivite Hatırlatıcısı | Su İçme Hatırlatıcısı |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/aktivite-kaydedildi.jpeg" width="200" alt="Aktivite Kaydedildi" /><br><sub><b>Şekil 13: Aktivitenin Firestore kaydı</b></sub> | <img src="./screenshots/istatistik-ozet.jpeg" width="200" alt="Genel Toplam" /><br><sub><b>Şekil 14: Toplamlar ve aktivite türü dağılımı</b></sub> | <img src="./screenshots/profil-hatirlatici.jpeg" width="200" alt="Aktivite Hatırlatıcısı" /><br><sub><b>Şekil 15: Saatli günlük bildirim</b></sub> | <img src="./screenshots/profil-su-hatirlatici.jpeg" width="200" alt="Su Hatırlatıcısı" /><br><sub><b>Şekil 16: Periyodik su hatırlatıcısı ve çıkış</b></sub> |
 
 ---
 

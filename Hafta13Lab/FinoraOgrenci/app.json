@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Finora",
+    "slug": "finora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.inci.finoralab",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-local-authentication"
+    ],
+    "icon": "./assets/icon.png"
+  }
+}

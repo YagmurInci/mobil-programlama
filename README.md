@@ -21,6 +21,7 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | **[Hafta 10 Lab](./Hafta10Lab/)** | API Tabanlı E-Ticaret Uygulaması | DummyJSON API'den ürün listeleme ve arama, dinamik ürün detayı, indirimli fiyat ve Context ile ortak sepet. | fetch, async/await, useEffect, Expo Router, Context API | ✅ Tamamlandı |
 | **[Hafta 11 Lab](./Hafta11Lab/)** | Akıllı Kampüs Sorun Bildirim | Kamera / galeriden fotoğraf, konum ve adres alma, kalıcı kayıt, arama / filtre ve haritalı detay ekranı. | expo-image-picker, expo-location, react-native-maps, AsyncStorage | ✅ Tamamlandı |
 | **[Hafta 12 Lab](./Hafta12Lab/)** | FitTrack – Fiziksel Aktivite Takibi | Firebase Auth & Cloud Firestore, GPS rota haritası, sensörler, rozetler, istatistikler, su takibi ve hatırlatıcılar. [🌐 Web sürümü](https://yagmurinci.github.io/mobil-programlama/) | Firebase, expo-location, expo-sensors, expo-notifications, react-native-maps, react-native-svg | ✅ Tamamlandı |
+| **[Hafta 13 Lab](./Hafta13Lab/)** | Finora – Kişisel Finans Uygulaması | Cüzdanlar, gelir / gider / transfer, aylık özet, planlar, CSV paylaşımı, SQLite yerel veri ve Supabase (RLS) bulut eşitlemesi. | expo-sqlite, Supabase, expo-secure-store, expo-notifications, Expo SDK 55 | ✅ Tamamlandı |
 | **[my-app](./my-app/)** | Expo Router & TypeScript Şablonu | TypeScript destekli, çift sekmeli, açık/koyu tema uyumlu başlangıç şablonu. | TypeScript, Expo Tabs, Themes | ✅ Tamamlandı |
 
 ---

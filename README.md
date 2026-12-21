@@ -85,6 +85,11 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 | :---: | :---: | :---: | :---: |
 | <img src="./Hafta12Lab/screenshots/ana-sayfa.jpeg" width="200" alt="Hafta 12 Ana Sayfa" /><br><sub><b>Hedef Halkası & Su Takibi</b></sub> | <img src="./Hafta12Lab/screenshots/aktivite-rota.jpeg" width="200" alt="Hafta 12 Rota Haritası" /><br><sub><b>GPS Rota & Sensörler</b></sub> | <img src="./Hafta12Lab/screenshots/istatistikler.jpeg" width="200" alt="Hafta 12 İstatistikler" /><br><sub><b>Günlük/Haftalık/Aylık Grafik</b></sub> | <img src="./Hafta12Lab/screenshots/profil.jpeg" width="200" alt="Hafta 12 Profil" /><br><sub><b>Hedef, VKİ & Hatırlatıcılar</b></sub> |
 
+### 📌 10. Hafta 13: Finora – Kişisel Finans Uygulaması
+| Cüzdan Bakiyeleri | Aylık Özet & Bütçe | İşlem Geçmişi | Planlar |
+| :---: | :---: | :---: | :---: |
+| <img src="./Hafta13Lab/screenshots/cuzdan.png" width="200" alt="Hafta 13 Cüzdan" /><br><sub><b>Nakit & Banka</b></sub> | <img src="./Hafta13Lab/screenshots/ozet.png" width="200" alt="Hafta 13 Özet" /><br><sub><b>Toplam, Bütçe & Dağılım</b></sub> | <img src="./Hafta13Lab/screenshots/gecmis.png" width="200" alt="Hafta 13 Geçmiş" /><br><sub><b>Gelir, Gider & Transfer</b></sub> | <img src="./Hafta13Lab/screenshots/plan.png" width="200" alt="Hafta 13 Plan" /><br><sub><b>Bütçe, Hedef & Abonelik</b></sub> |
+
 ---
 
 ## 🔍 Projelerin Detaylı İncelemesi
@@ -139,6 +144,10 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 - **Özet:** Firebase Authentication ve Cloud Firestore altyapısıyla kullanıcı hesaplarını yöneten, yürüyüş / koşu / bisiklet aktivitelerini GPS, kronometre ve hareket sensörleriyle takip eden kapsamlı fitness uygulaması. Ekstra özellik olarak günlük su tüketimi takibi, periyodik su içme hatırlatıcısı, boy/kilo üzerinden VKİ (BMI) hesabı ve kiloya duyarlı kalori hesabı eklenmiştir.
 - **Teknik Detaylar:** Expo Router `(auth)` ve `(main)` gruplu navigasyon (5 ana sekme + gizli `istatistik` ve `sensorler` ekranları), Haversine formülü ve segmentli `react-native-maps` rota çizimi, `expo-sensors` (`Pedometer`, `Accelerometer`, `Gyroscope`), `expo-notifications` ile günlük aktivite / su / hedef / rozet bildirimleri, `react-native-svg` ile hedef halkası ve grafikler, Firestore `runTransaction` tabanlı rozet kazanma ve kullanıcı izolasyonlu güvenlik kuralları. Önceki projelerle uyumlu **bordo–mavi (`#480507` / `#1E40AF`)** renk paleti ve `.env` tabanlı Firebase yapılandırması kullanılmıştır.
 - **Web Sürümü:** `react-native-web` ile tarayıcıya uyarlanıp GitHub Pages'te yayınlandı → **[yagmurinci.github.io/mobil-programlama](https://yagmurinci.github.io/mobil-programlama/)** (GPS, sensörler ve bildirimler yalnızca mobilde çalışır).
+
+### 🔹 [Hafta 13 Lab: Finora – Kişisel Finans Uygulaması](./Hafta13Lab/)
+- **Özet:** Cüzdanlar, gelir / gider / transfer kayıtları, aylık özet ve bütçe, işlem geçmişi, planlar (bütçe, hedef, abonelik) ve CSV paylaşımı sunan kişisel finans uygulaması.
+- **Teknik Detaylar:** Expo SDK 55, `expo-sqlite` ile ilişkisel yerel veri (tutarlar tam sayı kuruş, tek satırlı transfer, `balances` görünümü), Supabase Auth ve Row Level Security korumalı sürümlü JSONB bulut eşitlemesi, `expo-secure-store` ile oturum saklama, 9 otomatik test. Expo Go uyumluluğu için `expo-notifications` tembel yüklenir.
 
 ### 🔹 [my-app: Expo Router & TypeScript Şablonu](./my-app/)
 - **Özet:** Modern sekmeli (Tabs) yönlendirme yapısı, açık/koyu tema kontrolü ve TypeScript tip güvenliği.

@@ -8,6 +8,24 @@ Geliştirici: **[Yağmur İnci](https://github.com/YagmurInci)**
 
 ---
 
+## 📸 Ekran Görüntüleri
+
+Görüntüler 08. föydeki örnek senaryoyla alınmıştır: 3.000 TL burs (gelir), 125,50 TL yemek (gider) ve Nakit → Banka 500 TL transfer.
+
+### 💼 Cüzdanlar ve Aylık Özet
+| Cüzdan Bakiyeleri | Aralık Özeti | Önceki Ay (Kasım) |
+| :---: | :---: | :---: |
+| <img src="./screenshots/cuzdan.png" width="220" alt="Finora Cüzdan Ekranı" /><br><sub><b>Şekil 1: Nakit 2.374,50 ₺ ve Banka 500 ₺</b></sub> | <img src="./screenshots/ozet.png" width="220" alt="Finora Aralık Özeti" /><br><sub><b>Şekil 2: Toplam 2.874,50 ₺, bütçe aşımı ve harcama dağılımı</b></sub> | <img src="./screenshots/ozet-onceki-ay.png" width="220" alt="Finora Kasım Özeti" /><br><sub><b>Şekil 3: Ay değiştirme; işlem olmayan ayda gelir/gider sıfır</b></sub> |
+
+### 📋 Geçmiş ve Planlar
+| İşlem Geçmişi | Planlar |
+| :---: | :---: |
+| <img src="./screenshots/gecmis.png" width="220" alt="Finora Geçmiş Ekranı" /><br><sub><b>Şekil 4: Transfer, gider ve gelir; kategori filtreleri, düzenle / sil</b></sub> | <img src="./screenshots/plan.png" width="220" alt="Finora Plan Ekranı" /><br><sub><b>Şekil 5: Aylık bütçe planları (Hedef ve Abonelik sekmeleri)</b></sub> |
+
+> Transfer kendi paranı başka cüzdana taşıdığı için **toplam değişmez** (2.874,50 ₺) ve aylık **gidere sayılmaz**; Özet'te gider yalnızca 125,50 ₺ yemek harcamasıdır.
+
+---
+
 ## 🚀 Ekranlar ve Özellikler
 
 Uygulama altı sekmeden oluşur (`App.js` → `src/screens/`):
